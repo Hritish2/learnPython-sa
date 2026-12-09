@@ -1,0 +1,15 @@
+apple_box = [5, 12, 20, 7, 15]
+total_apples = 0
+large_apples = 0
+
+for apples in apple_box:
+    total_apples = total_apples+ apples
+
+    if apples > 10:
+        large_apples= large_apples + 1
+
+print ("total apples: ", total_apples)
+print ("large apples: ", large_apples)
+
+
+
