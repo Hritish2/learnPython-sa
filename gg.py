@@ -14,9 +14,11 @@ address = None
 print (age)
 print (pi)
 print (name)
-
+print (bool(12))
 print(type(age))
 print(type(pi))
 print(type(name))
+
+
 
 
