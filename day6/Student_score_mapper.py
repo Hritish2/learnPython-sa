@@ -5,4 +5,4 @@ passed_students = {name:"pass" for name, score in zip(students, scores) if score
 
 print (passed_students)
 
-
+  
